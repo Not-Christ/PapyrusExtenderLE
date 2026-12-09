@@ -1,0 +1,17 @@
+#pragma once
+
+#include "LE/LEAddresses.h"
+#include "LE/X86Detour.h"
+#include "LE/REXCompat.h"
+#include "LE/PapyrusVM.h"
+#include "LE/RE/Core.h"
+#include "LE/RE/Condition.h"
+#include "LE/RE/Events.h"
+#include "LE/RE/Forms.h"
+#include "LE/RE/Magic.h"
+#include "LE/RE/Inventory.h"
+#include "LE/RE/Graphics.h"
+#include "LE/RE/Actor.h"
+#include "LE/RE/World.h"
+#include "LE/RE/UI.h"
+#include "LE/SKSECompat.h"
